@@ -77,14 +77,10 @@ function heroHtml() {
     </div>
     <div class="auth-hero-inner">
       <div class="brand">${brandMark(46)}<span class="brand-name">Nean <em>🦋</em></span></div>
-      <h1>Share moments.<br />Spread butterfly likes.</h1>
-      <p>Photos, short videos and real-time chats with the people you love — voice notes, reactions and all.</p>
+      <h1>Where beaches float<br />and miguels loath.</h1>
+      <p>Abundance of love.</p>
       <div class="auth-features">
-        <span class="auth-feature">${icon('image', 15)} Photos &amp; short videos</span>
-        <span class="auth-feature">${butterfly(15)} Butterfly likes</span>
-        <span class="auth-feature">${icon('chat', 15)} Real-time DMs &amp; groups</span>
-        <span class="auth-feature">${icon('mic', 15)} Voice notes</span>
-        <span class="auth-feature">${icon('lock', 15)} Private accounts</span>
+        <span class="auth-feature">${butterfly(15)} Sex &amp; money</span>
       </div>
     </div>
   </aside>`;
