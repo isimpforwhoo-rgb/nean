@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7c3aed"/>
+      <stop offset="0.55" stop-color="#a855f7"/>
+      <stop offset="1" stop-color="#ec4899"/>
+    </linearGradient>
+    <linearGradient id="wing" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#f3e8ff"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.42" r="0.55">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="512" height="512" rx="120" fill="url(#bg)"/>
+  <circle cx="256" cy="230" r="210" fill="url(#glow)"/>
+  <g transform="translate(128 116) scale(2.15)">
+    <path d="M60 56 C 52 30, 22 12, 14 28 C 6 44, 30 60, 60 62 Z" fill="url(#wing)"/>
+    <path d="M60 56 C 68 30, 98 12, 106 28 C 114 44, 90 60, 60 62 Z" fill="url(#wing)"/>
+    <path d="M60 64 C 40 66, 20 76, 26 94 C 32 108, 54 98, 60 78 Z" fill="url(#wing)" opacity="0.86"/>
+    <path d="M60 64 C 80 66, 100 76, 94 94 C 88 108, 66 98, 60 78 Z" fill="url(#wing)" opacity="0.86"/>
+    <circle cx="44" cy="38" r="4.5" fill="#c084fc" opacity="0.7"/>
+    <circle cx="76" cy="38" r="4.5" fill="#c084fc" opacity="0.7"/>
+    <circle cx="42" cy="86" r="3.2" fill="#f0abfc" opacity="0.8"/>
+    <circle cx="78" cy="86" r="3.2" fill="#f0abfc" opacity="0.8"/>
+    <ellipse cx="60" cy="62" rx="4.6" ry="22" fill="#4c1d95"/>
+    <circle cx="60" cy="36" r="5.4" fill="#4c1d95"/>
+    <path d="M57 32 C 52 20, 44 16, 39 18" fill="none" stroke="#4c1d95" stroke-width="2.4" stroke-linecap="round"/>
+    <path d="M63 32 C 68 20, 76 16, 81 18" fill="none" stroke="#4c1d95" stroke-width="2.4" stroke-linecap="round"/>
+  </g>
+</svg>

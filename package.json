@@ -1,0 +1,16 @@
+{
+  "name": "papillon",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Nean 🦋 — a real-time social app for posting, butterfly likes and direct messages, powered by Supabase.",
+  "scripts": {
+    "start": "node server.mjs",
+    "test:sql": "node tests/sql.test.mjs",
+    "test:e2e": "node tests/e2e.test.mjs"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "^0.6.4",
+    "playwright-core": "^1.66.1"
+  }
+}
